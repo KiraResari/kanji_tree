@@ -10617,6 +10617,41 @@
 			"stroke_arrangement": "⿰",
 			"stroke_count": 10,
 			"parent_names":["R85 Water", "X7-15 Nourish"]	
+		},
+		{
+			"name": "The Following",
+			"character": "翌",
+			"stroke_arrangement": "⿱",
+			"stroke_count": 11,
+			"parent_names":["Feathers", "Stand"]	
+		},
+		{
+			"name": "Holy",
+			"character": "聖",
+			"stroke_arrangement": "⿱",
+			"stroke_count": 13,
+			"parent_names":["Ear", "Mouth", "King"]	
+		},
+		{
+			"name": "Delusion",
+			"character": "惑",
+			"stroke_arrangement": "⿱",
+			"stroke_count": 12,
+			"parent_names":["Some", "Heart"]	
+		},
+		{
+			"name": "Companion",
+			"character": "朋",
+			"stroke_arrangement": "⿰",
+			"stroke_count": 8,
+			"parent_names":["Moon"]	
+		},
+		{
+			"name": "Crumble",
+			"character": "崩",
+			"stroke_arrangement": "⿱",
+			"stroke_count": 11,
+			"parent_names":["Mountain", "Companion"]	
 		}
 	],
 	"radical":[
