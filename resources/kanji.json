@@ -10652,6 +10652,41 @@
 			"stroke_arrangement": "⿱",
 			"stroke_count": 11,
 			"parent_names":["Mountain", "Companion"]	
+		},
+		{
+			"name": "Lung",
+			"character": "肺",
+			"stroke_arrangement": "⿰",
+			"stroke_count": 9,
+			"parent_names":["Moon", "City"]	
+		},
+		{
+			"name": "Turmoil",
+			"character": "匈",
+			"stroke_arrangement": "⿹",
+			"stroke_count": 6,
+			"parent_names":["R20 Wrap", "Villain"]	
+		},
+		{
+			"name": "Bosom",
+			"character": "胸",
+			"stroke_arrangement": "⿰",
+			"stroke_count": 10,
+			"parent_names":["Moon", "Turmoil"]	
+		},
+		{
+			"name": "Undress",
+			"character": "脱",
+			"stroke_arrangement": "⿰",
+			"stroke_count": 11,
+			"parent_names":["Moon", "X7-10 Horned Big Brother"]	
+		},
+		{
+			"name": "Skewer",
+			"character": "串",
+			"stroke_arrangement": "⬚",
+			"stroke_count": 7,
+			"parent_names":["Middle", "Mouth"]	
 		}
 	],
 	"radical":[
